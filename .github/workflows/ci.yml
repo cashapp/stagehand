@@ -12,7 +12,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
       - name: Bundle Install
         run: bundle install --gemfile=Example/Gemfile
       - name: Lint podspecs
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
       - name: Build
         run: |
           # select minimum supported Xcode version
@@ -42,7 +42,7 @@ jobs:
       fail-fast: false
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
       - name: Bundle Install
         run: bundle install --gemfile=Example/Gemfile
       - name: Pod Install
@@ -58,7 +58,7 @@ jobs:
             -sdk iphonesimulator \
             -destination "platform=iOS Simulator,OS=18.0,name=iPhone 16 Pro"
       - name: Upload Results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4.6.2
         if: failure()
         with:
           name: Test Results
