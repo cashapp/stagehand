@@ -32,8 +32,7 @@ jobs:
           # TODO: add SPM test target, for now just run build on all products.
           xcodebuild build \
             -scheme Stagehand-Package \
-            -sdk iphonesimulator \
-            -destination "OS=18.5,name=iPhone 16 Pro"
+            -destination "generic/platform=iOS Simulator"
 
   xcode-build:
     name: Xcode Build
